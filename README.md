@@ -1,6 +1,6 @@
 #Vision System — Environmental Degradation Test
 
-## Aim of the code//recruit
+## Aim of the code//recruitmenttask
 
 This code tests how well an AI model can identify underwater objects
 when the camera conditions are bad — like murky water, deep water color
